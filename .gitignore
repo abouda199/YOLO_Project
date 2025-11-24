@@ -1,0 +1,15 @@
+# Environnement Python
+yolo_env/
+__pycache__/
+*.pyc
+
+# Datasets et résultats d’entraînement
+datasets/
+custom_runs/
+images/
+
+# Modèle entraîné
+yolov8n.pt
+
+# Archives et fichiers temporaires
+*.zip
